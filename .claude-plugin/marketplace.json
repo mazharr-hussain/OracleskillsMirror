@@ -43,6 +43,10 @@
         "oracle-simple-vector-sdk",
         "vector-database"
       ],
+      "skills": [
+        "./",
+        "./agent-engine"
+      ],
       "strict": false
     },
     {
